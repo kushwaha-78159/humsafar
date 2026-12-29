@@ -1,0 +1,28 @@
+{
+  "name": "humsafar",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "license": "UNLICENSED",
+  "scripts": {
+    "dev": "next dev --hostname 0.0.0.0 --port ${PORT:-3000}",
+    "build": "next build",
+    "check": "tsc --noEmit",
+    "dev:static": "next dev --hostname 0.0.0.0 --port ${PORT:-3000}",
+    "build:static": "next build"
+  },
+  "dependencies": {
+    "lucide-react": "^0.577.0",
+    "next": "16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.5",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "pnpm": "10.18.0",
+    "typescript": "5.9.3"
+  },
+  "packageManager": "pnpm@10.18.0"
+}

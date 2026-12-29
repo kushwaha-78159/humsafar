@@ -1,0 +1,12 @@
+{
+  "name": "Humsafar — For Hema",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:1-22-bookworm",
+  "postCreateCommand": "corepack pnpm install --frozen-lockfile",
+  "forwardPorts": [3000],
+  "portsAttributes": {
+    "3000": {
+      "label": "Humsafar for Hema",
+      "onAutoForward": "openBrowser"
+    }
+  }
+}
